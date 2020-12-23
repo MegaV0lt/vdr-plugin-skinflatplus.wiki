@@ -1,0 +1,10 @@
+h1. SetItemRecording
+
+Ansicht skinFlat lang
+!http://projects.vdr-developer.org/attachments/1650/004.jpeg!
+
+Ansicht skinFlat kurz
+!http://projects.vdr-developer.org/attachments/1651/008.jpeg!
+
+Ansicht skinFlat kurz + Info
+!http://projects.vdr-developer.org/attachments/1652/012.jpeg!
