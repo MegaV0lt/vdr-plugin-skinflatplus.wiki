@@ -1,0 +1,170 @@
+h1. MegaV0lt MV-Theme
+
+Vorschau von allen Themes
+
+!http://projects.vdr-developer.org/attachments/1769/MV_Themes-preview.jpg!
+
+h2. Einstellungen
+
+h3. OSD-Einstellungen
+
+* Standard-Schriftart: VDRPT Sans:Regular
+* Kleine Schriftart: PT Sans:Regular
+* Festbreiten-Schriftart: Nimbus Mono L:Bold
+* Standard-Schriftgröße: 3,9
+* Kleine Schriftgröße: 3,1
+* Festbreiten-Schriftgröße: 2,8
+
+h3. Plugin-Einstellungen
+
+* Decordatei: MV rect sml
+* OSD vertikaler Rand: 0
+* OSD horizontaler Rand: 0
+* TopBar Font Größe: 5,0
+
+
+Theme: MV_Green
+
+Menü
+!https://projects.vdr-developer.org/attachments/download/2114/men%C3%BC.jpg!
+
+Program-Übersicht
+!https://projects.vdr-developer.org/attachments/download/2115/programm.jpg!
+
+Aufnahmen
+!https://projects.vdr-developer.org/attachments/download/2109/aufnahmen.jpg!
+
+Aufnahme-Wiedergabe
+!https://projects.vdr-developer.org/attachments/download/2118/wiedergabe.jpg!
+
+Timer
+!https://projects.vdr-developer.org/attachments/download/2116/timer.jpg!
+
+Einstellungen flatPlus
+!https://projects.vdr-developer.org/attachments/download/2110/einstellungen_flatplus.jpg!
+
+Einstellungen OSD
+!https://projects.vdr-developer.org/attachments/download/2111/einstellungen_osd.jpg!
+
+EPG-Info
+!https://projects.vdr-developer.org/attachments/download/2112/epg_info.jpg!
+
+Kanal-Info
+!https://projects.vdr-developer.org/attachments/download/2113/kanal_info.jpg!
+
+Timer-Info
+!https://projects.vdr-developer.org/attachments/download/2117/timer_info.jpg!
+
+
+h3. Empfohlene Einstellungen im skin-flatplus-Plugin
+
+skinflatplus.ButtonsShowEmpty = 0
+skinflatplus.ChannelFormatShow = 1
+skinflatplus.ChannelIconsShow = 1
+skinflatplus.ChannelResolutionAspectShow = 1
+skinflatplus.ChannelSimpleAspectFormat = 1
+skinflatplus.decorBorderButtonByTheme = 1
+skinflatplus.decorBorderButtonSizeUser = 5
+skinflatplus.decorBorderButtonTypeUser = 0
+skinflatplus.decorBorderChannelByTheme = 1
+skinflatplus.decorBorderChannelSizeUser = 5
+skinflatplus.decorBorderChannelTypeUser = 1
+skinflatplus.decorBorderMenuContentByTheme = 1
+skinflatplus.decorBorderMenuContentHeadByTheme = 1
+skinflatplus.decorBorderMenuContentHeadSizeUser = 0
+skinflatplus.decorBorderMenuContentHeadTypeUser = 0
+skinflatplus.decorBorderMenuContentSizeUser = 0
+skinflatplus.decorBorderMenuContentTypeUser = 0
+skinflatplus.decorBorderMenuItemByTheme = 1
+skinflatplus.decorBorderMenuItemSizeUser = 2
+skinflatplus.decorBorderMenuItemTypeUser = 1
+skinflatplus.decorBorderMessageByTheme = 1
+skinflatplus.decorBorderMessageSizeUser = 0
+skinflatplus.decorBorderMessageTypeUser = 0
+skinflatplus.decorBorderReplayByTheme = 1
+skinflatplus.decorBorderReplaySizeUser = 0
+skinflatplus.decorBorderReplayTypeUser = 1
+skinflatplus.decorBorderTopBarByTheme = 1
+skinflatplus.decorBorderTopBarSizeUser = 5
+skinflatplus.decorBorderTopBarTypeUser = 1
+skinflatplus.decorBorderTrackByTheme = 1
+skinflatplus.decorBorderTrackSizeUser = 0
+skinflatplus.decorBorderTrackTypeUser = 0
+skinflatplus.decorBorderVolumeByTheme = 1
+skinflatplus.decorBorderVolumeSizeUser = 0
+skinflatplus.decorBorderVolumeTypeUser = 0
+skinflatplus.DecorIndex = 18
+skinflatplus.decorProgressChannelByTheme = 1
+skinflatplus.decorProgressChannelSizeUser = 20
+skinflatplus.decorProgressChannelTypeUser = 0
+skinflatplus.decorProgressMenuItemByTheme = 1
+skinflatplus.decorProgressMenuItemSizeUser = 20
+skinflatplus.decorProgressMenuItemTypeUser = 0
+skinflatplus.decorProgressReplayByTheme = 1
+skinflatplus.decorProgressReplaySizeUser = 20
+skinflatplus.decorProgressReplayTypeUser = 0
+skinflatplus.decorProgressSignalByTheme = 1
+skinflatplus.decorProgressSignalSizeUser = 20
+skinflatplus.decorProgressSignalTypeUser = 0
+skinflatplus.decorProgressVolumeByTheme = 1
+skinflatplus.decorProgressVolumeSizeUser = 20
+skinflatplus.decorProgressVolumeTypeUser = 0
+skinflatplus.DiskUsageShow = 2
+skinflatplus.EpgAdditionalInfoShow = 1
+skinflatplus.EpgRerunsShow = 1
+skinflatplus.MainMenuItemScale = 1.000000
+skinflatplus.marginOsdHor = 0
+skinflatplus.marginOsdVer = 0
+skinflatplus.MenuChannelView = 1
+skinflatplus.MenuContentFullSize = 0
+skinflatplus.MenuEventView = 1
+skinflatplus.MenuItemIconsShow = 1
+skinflatplus.MenuItemPadding = 0
+skinflatplus.MenuItemParseTilde = 1
+skinflatplus.MenuItemRecordingClearPercent = 1
+skinflatplus.MenuItemRecordingShowFolderDate = 1
+skinflatplus.MenuRecordingView = 1
+skinflatplus.MenuTimerView = 3
+skinflatplus.MessageOffset = 0
+skinflatplus.RecordingAdditionalInfoShow = 1
+skinflatplus.RecordingFormatShow = 1
+skinflatplus.RecordingResolutionAspectShow = 1
+skinflatplus.RecordingSimpleAspectFormat = 1
+skinflatplus.SignalQualityShow = 1
+skinflatplus.SignalQualityUseColors = 1
+skinflatplus.TopBarFontSize = 0.050000
+skinflatplus.TopBarMenuIconShow = 1
+skinflatplus.TopBarRecConflictsHigh = 3
+skinflatplus.TopBarRecConflictsShow = 1
+skinflatplus.TopBarRecordingShow = 1
+skinflatplus.TVScraperChanInfoPosterSize = 0.010000
+skinflatplus.TVScraperChanInfoShowPoster = 1
+skinflatplus.TVScraperEPGInfoShowActors = 0
+skinflatplus.TVScraperEPGInfoShowPoster = 1
+skinflatplus.TVScraperRecInfoShowActors = 0
+skinflatplus.TVScraperRecInfoShowPoster = 1
+
+h3. Empfohlene Einstellungen im VDR (Menue - Einstellungen - OSD)
+
+FontFix = Nimbus Mono L:Bold
+FontFixSize = 30
+FontFixSizeP = 0.028000
+FontOsd = VDRPT Sans:Regular
+FontOsdSize = 42
+FontOsdSizeP = 0.039000
+FontSml = PT Sans:Regular
+FontSmlSize = 33
+FontSmlSizeP = 0.031000
+OSDAspect = 1.000000
+OSDHeight = 1080
+OSDHeightP = 1.000000
+OSDLanguage = de_DE
+OSDLeft = 0
+OSDLeftP = 0.000000
+OSDMessageTime = 5
+OSDSkin = flatPlus
+OSDTheme = MVGreen
+OSDTop = 0
+OSDTopP = 0.000000
+OSDWidth = 1920
+OSDWidthP = 1.000000
