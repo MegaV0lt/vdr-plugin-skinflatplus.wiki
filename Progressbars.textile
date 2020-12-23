@@ -1,0 +1,31 @@
+h1. Progressbars
+
+0 = small line + big line
+!http://projects.vdr-developer.org/attachments/1493/progress_0.png!
+
+1 = big line
+!http://projects.vdr-developer.org/attachments/1494/progress_1.png!
+
+2 = big line + outline
+!http://projects.vdr-developer.org/attachments/1495/progress_2.png!
+
+3 = small line + big line + dot
+!http://projects.vdr-developer.org/attachments/1496/progress_3.png!
+
+4 = big line + dot
+!http://projects.vdr-developer.org/attachments/1498/progress_4.png!
+
+5 = big line + outline + dot
+!http://projects.vdr-developer.org/attachments/1489/progress_5.png!
+
+6 = small line + dot
+!http://projects.vdr-developer.org/attachments/1490/progress_6.png!
+
+7 = outline + dot
+!http://projects.vdr-developer.org/attachments/1491/progress_7.png!
+
+8 = small line + big line + alpha blend
+!http://projects.vdr-developer.org/attachments/1492/progress_8.png!
+
+9 = big line + alpha blend
+!http://projects.vdr-developer.org/attachments/1497/progress_9.png!
