@@ -1,0 +1,10 @@
+h1. SetItemTimer
+
+Ansicht flatPlus lang
+!http://projects.vdr-developer.org/attachments/1644/003.jpeg!
+
+Ansicht flatPlus kurz
+!http://projects.vdr-developer.org/attachments/1645/007.jpeg!
+
+Ansicht flatPlus kurz + EPG
+!http://projects.vdr-developer.org/attachments/1646/011.jpeg!
