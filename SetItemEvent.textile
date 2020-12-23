@@ -1,0 +1,10 @@
+h1. SetItemEvent (Programmmenü)
+
+Ansicht flatPlus lang
+!http://projects.vdr-developer.org/attachments/1647/001.jpeg!
+
+Ansicht flatPlus kurz
+!http://projects.vdr-developer.org/attachments/1648/006.jpeg!
+
+Ansicht flatPlus kurz + EPG
+!http://projects.vdr-developer.org/attachments/1649/009.jpeg!
