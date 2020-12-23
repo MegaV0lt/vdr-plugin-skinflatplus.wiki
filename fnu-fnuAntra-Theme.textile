@@ -1,0 +1,27 @@
+h1. Fnu fnuAntra-Theme
+
+h2. Einstellungen
+
+h3. OSD-Einstellungen
+
+* Standard-Schriftart: VDRSymbols Sans:Book
+* Kleine Schriftart: VDRSymbols Sans:Book
+* Festbreiten-Schriftart: Courier:Bold
+* Standard-Schriftgröße: 3,0
+* Kleine Schriftgröße: 2,0
+* Festbreiten-Schriftgröße: 3,0
+
+Kanal-Info
+!http://projects.vdr-developer.org/attachments/1737/fnu_anthra_chan_info.jpg!
+
+Kanal-Info 2
+!http://projects.vdr-developer.org/attachments/1738/fnu_anthra_chan_info2.jpg!
+
+EPG-Info
+!http://projects.vdr-developer.org/attachments/1733/fnu_anthra_info.jpg!
+
+Aufnahmen
+!http://projects.vdr-developer.org/attachments/1734/fnu_anthra_reclist.jpg!
+
+epgsearch
+!http://projects.vdr-developer.org/attachments/1735/fnu_anthra_sched.jpg!
