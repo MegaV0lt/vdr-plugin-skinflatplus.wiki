@@ -1,0 +1,13 @@
+h1. SetItemChannel
+
+Ansicht flatPlus lang
+!http://projects.vdr-developer.org/attachments/1640/002.jpeg!
+
+Ansicht flatPlus lang + EPG
+!http://projects.vdr-developer.org/attachments/1641/005.jpeg!
+
+Ansicht flatPlus kurz
+!http://projects.vdr-developer.org/attachments/1642/010.jpeg!
+
+Ansicht flatPlus kurz + EPG
+!http://projects.vdr-developer.org/attachments/1643/013.jpeg!
