@@ -1,0 +1,46 @@
+h1. Martin default-Theme
+
+h2. Einstellungen
+
+h3. OSD-Einstellungen
+
+* Standard-Schriftart: Ubuntu:Medium
+* Kleine Schriftart: Ubuntu:Medium
+* Festbreiten-Schriftart: Corier:Bold
+* Standard-Schriftgröße: 4,0
+* Kleine Schriftgröße: 2,5
+* Festbreiten-Schriftgröße: 3,0
+
+h3. Plugin-Einstellungen
+
+* Decordatei: rect sml
+* OSD vertikaler Rand: 5
+* OSD horizontaler Rand: 5
+* TopBar Font Größe: 5,0
+
+Kanal-Info
+!http://projects.vdr-developer.org/attachments/1716/001.jpeg!
+
+EPG-Info
+!http://projects.vdr-developer.org/attachments/1717/002.jpeg!
+
+EPG-Info 2
+!http://projects.vdr-developer.org/attachments/1718/003.jpeg!
+
+epgsearch
+!http://projects.vdr-developer.org/attachments/1719/004.jpeg!
+
+Aufzeichnungen
+!http://projects.vdr-developer.org/attachments/1720/005.jpeg!
+
+Aufnahme
+!http://projects.vdr-developer.org/attachments/1712/006.jpeg!
+
+Menü
+!http://projects.vdr-developer.org/attachments/1713/007.jpeg!
+
+Neutrinoepg-Plugin
+!http://projects.vdr-developer.org/attachments/1714/008.jpeg!
+
+Timer
+!http://projects.vdr-developer.org/attachments/1715/009.jpeg!
