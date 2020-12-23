@@ -1,0 +1,23 @@
+h1. Borders
+
+Alle Borders sind mit einer Größe von 20 Pixeln.
+
+0 = none
+
+1 = rect
+!http://projects.vdr-developer.org/attachments/1484/border_1.png!
+
+2 = round
+!http://projects.vdr-developer.org/attachments/1485/border_2.png!
+
+3 = invert round
+!http://projects.vdr-developer.org/attachments/1486/border_3.png!
+
+4 = rect + alpha blend
+!http://projects.vdr-developer.org/attachments/1487/border_4.png!
+
+5 = round + alpha blend
+!http://projects.vdr-developer.org/attachments/1488/border_5.png!
+
+6 = invert round + alpha blend
+!http://projects.vdr-developer.org/attachments/1483/border_6.png!
