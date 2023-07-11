@@ -76,12 +76,10 @@ Weiter kann die Anzeige der Kanalinfo, des Menü und weiteres individuell konfig
 
 h2. Installation
 
-Für Skin flatPlus wird ImageMagick oder GraphicsMagick benötigt.
-<pre>
-aptitude install libmagick++6 libmagick++-dev
-oder
-aptitude install graphicsmagick libgraphicsmagick-dev
-</pre>
+Für Skin flatPlus wird ImageMagick 
+<pre>aptitude install libmagick++6 libmagick++-dev</pre>
+oder GraphicsMagick benötigt.
+<pre>aptitude install graphicsmagick libgraphicsmagick-dev</pre>
 
 Installation wie bei allen VDR Plugins
 * make
@@ -118,34 +116,25 @@ Versteckte Einstellungen sind Einstellungen die in der VDR setup.conf konfigurie
 
 h3. Kanallogos
 
-Skinflat unterstützt die Anzeige von Kanallogos.
-Für die Kanallogos empfehle ich eine der folgenden Logo-Skripte:
-https://github.com/MegaV0lt/Picon.cz2VDR (Meine Empfehlung)
+Skinflat unterstützt die Anzeige von Kanallogos. Für die Kanallogos empfehle ich eine der folgenden Logo-Skripte:
+<pre>https://github.com/MegaV0lt/Picon.cz2VDR (Meine Empfehlung)
 https://github.com/MegaV0lt/Picons2VDR
-https://github.com/MegaV0lt/MP_Logos
+https://github.com/MegaV0lt/MP_Logos</pre>
 
 Die Logos müssen im folgenden Ordner zur Verfügung gestellt werden:
-<pre>
-<VDRResourceDirectory>/plugins/skinflat/logos/
-</pre>
+<pre><VDRResourceDirectory>/plugins/skinflat/logos/</pre>
 
 Der Pfad zum Logo-Ordner kann über folgenden Parameter angepasst werden
-<pre>
--l <LOGOPATH>, --logopath=<LOGOPATH>
-</pre>
+<pre>-l <LOGOPATH>, --logopath=<LOGOPATH></pre>
 
 h3. epgd & doppelte Informationen in EPG-Text
 
 Wenn epgd + epg2vdr verwendet wird, wird der angezeigte EPG-Text über die eventsview.sql festgelegt (in der epgd.conf Option: EpgView).
 Mit der default eventsview.sql ist im EPG-Text die Schauspieler, Serien- und Filminformationen mit enthalten. Da diese dann doppelt angezeigt werden würden (im EPG-Text und in den extra Bereichen über scraper2vdr) existiert im contrib-Ordner von flatPlus eine eigene "eventsview-flatplus.sql". Mit dieser wird im EPG-Text wirklich nur der EPG-Text ausgeben und keine weiteren Informationen.
 Ich empfehle diese zu verwenden. Dafür einfach die Datei aus den contrib Ordner nach /etc/epgd/ kopieren und in der epgd.conf folgenden Eintrag verwenden:
-<pre>
-EpgView = eventsview-flatplus.sql
-</pre>
+<pre>EpgView = eventsview-flatplus.sql</pre>
 Mit konfigurierten externen EPG-Quellen kann folgende Datei verwendet werden:
-<pre>
-EpgView = eventsview-MV.sql
-</pre>
+<pre>EpgView = eventsview-MV.sql</pre>
 
 h3. Themes
 
