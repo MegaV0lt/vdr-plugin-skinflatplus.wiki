@@ -2,7 +2,7 @@ h1. MegaV0lt MV-Theme
 
 Vorschau von allen Themes
 
-![Auswahl_235](https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/70d57e7d-3908-4496-b74e-e5e8fe2bc76a)
+![Auswahl_235](https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/24c04aa8-bf2b-4083-b119-a5b8d105c1f3)
 
 h2. Einstellungen
 
