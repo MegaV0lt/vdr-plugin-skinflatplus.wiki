@@ -94,7 +94,7 @@ Der Skin muss im Menü unter Einstellungen -> OSD ausgewählt werden.
 h3. git-Zugriff
 
 Auf das git kann mittels 
-<pre>git clone http://projects.vdr-developer.org/git/skin-flatplus.git/</pre>
+<pre>git clone https://github.com/MegaV0lt/vdr-plugin-skinflatplus</pre>
 
 zugegriffen werden.
 Da im git natürlich aktiv entwickelt wird können Fehler nicht ausgeschlossen werden (ich empfehle es nicht für produktive Systeme)
@@ -119,8 +119,10 @@ Versteckte Einstellungen sind Einstellungen die in der VDR setup.conf konfigurie
 h3. Kanallogos
 
 Skinflat unterstützt die Anzeige von Kanallogos.
-Für die Kanallogos empfehle ich die Logos von Copperhead: http://creimer.net/channellogos/
-Ich nutze "skindesigner-white"
+Für die Kanallogos empfehle ich eine der folgenden Logo-Skripte:
+https://github.com/MegaV0lt/Picon.cz2VDR (Meine Empfehlung)
+https://github.com/MegaV0lt/Picons2VDR
+https://github.com/MegaV0lt/MP_Logos
 
 Die Logos müssen im folgenden Ordner zur Verfügung gestellt werden:
 <pre>
@@ -139,6 +141,10 @@ Mit der default eventsview.sql ist im EPG-Text die Schauspieler, Serien- und Fil
 Ich empfehle diese zu verwenden. Dafür einfach die Datei aus den contrib Ordner nach /etc/epgd/ kopieren und in der epgd.conf folgenden Eintrag verwenden:
 <pre>
 EpgView = eventsview-flatplus.sql
+</pre>
+Mit konfigurierten externen EPG-Quellen kann folgende Datei verwendet werden:
+<pre>
+EpgView = eventsview-MV.sql
 </pre>
 
 h3. Themes
