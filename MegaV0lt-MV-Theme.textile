@@ -1,8 +1,8 @@
 h1. MegaV0lt MV-Theme
 
-Vorschau von allen Themes
+Vereinfachte Vorschau von allen Farben der Themen
 
-![Auswahl_235](https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/24c04aa8-bf2b-4083-b119-a5b8d105c1f3)
+!https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/85c551f3-6cce-454e-9c85-c67052fb127b!
 
 h2. Einstellungen
 
@@ -23,50 +23,55 @@ h3. Plugin-Einstellungen
 * TopBar Font Größe: 5,0
 
 
-Theme: MV_Green
+Theme: MV_Indigo (Alle Bilder auf 800 x 600 Pixel verkleinert)
 
 Menü
-!https://projects.vdr-developer.org/attachments/download/2114/men%C3%BC.jpg!
+!https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/de14baae-a56d-4e96-a7b1-65cba37571ae!
 
-Program-Übersicht
-!https://projects.vdr-developer.org/attachments/download/2115/programm.jpg!
+Program Übersicht (EPGsearch)
+!https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/cc70cb4e-c00b-4b69-8422-76d9124dbad8!
 
 Aufnahmen
-!https://projects.vdr-developer.org/attachments/download/2109/aufnahmen.jpg!
+!https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/5ad1b0c0-7f90-4642-88fb-2da32f15977d!
+!https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/bf732eb6-6508-486d-b9eb-90aac8b1374a!
 
-Aufnahme-Wiedergabe
-!https://projects.vdr-developer.org/attachments/download/2118/wiedergabe.jpg!
+Aufnahme Info
+!https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/10328c48-1b69-4082-8d77-1c99279435bd!
+
+Aufnahme Wiedergabe
+!https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/3f13bf70-6ce1-426c-8aaf-370ca71ce883!
+
+Kanäle
+!https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/a49594d3-0901-4e8c-9983-ea6c79d6ed1f!
 
 Timer
-!https://projects.vdr-developer.org/attachments/download/2116/timer.jpg!
-
-Einstellungen flatPlus
-!https://projects.vdr-developer.org/attachments/download/2110/einstellungen_flatplus.jpg!
+!https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/7612fe55-b32f-4f8a-ab37-284036212143!
 
 Einstellungen OSD
-!https://projects.vdr-developer.org/attachments/download/2111/einstellungen_osd.jpg!
-
-EPG-Info
-!https://projects.vdr-developer.org/attachments/download/2112/epg_info.jpg!
+!https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/3e6b8692-9b0f-402f-8517-d3530990e2b4!
 
 Kanal-Info
-!https://projects.vdr-developer.org/attachments/download/2113/kanal_info.jpg!
-
-Timer-Info
-!https://projects.vdr-developer.org/attachments/download/2117/timer_info.jpg!
+!https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/b113361d-0471-4f28-ace4-665ac5ff82f5!
 
 
 h3. Empfohlene Einstellungen im skin-flatplus-Plugin
 
 skinflatplus.ButtonsShowEmpty = 0
+skinflatplus.ChannelDvbapiInfoShow = 1
 skinflatplus.ChannelFormatShow = 1
 skinflatplus.ChannelIconsShow = 1
 skinflatplus.ChannelResolutionAspectShow = 1
+skinflatplus.ChannelShowStartTime = 1
 skinflatplus.ChannelSimpleAspectFormat = 1
+skinflatplus.ChannelTimeLeft = 0
+skinflatplus.ChannelWeatherShow = 1
 skinflatplus.decorBorderButtonByTheme = 1
 skinflatplus.decorBorderButtonSizeUser = 5
 skinflatplus.decorBorderButtonTypeUser = 0
 skinflatplus.decorBorderChannelByTheme = 1
+skinflatplus.decorBorderChannelEPGByTheme = 1
+skinflatplus.decorBorderChannelEPGSizeUser = 0
+skinflatplus.decorBorderChannelEPGTypeUser = 0
 skinflatplus.decorBorderChannelSizeUser = 5
 skinflatplus.decorBorderChannelTypeUser = 1
 skinflatplus.decorBorderMenuContentByTheme = 1
@@ -82,11 +87,11 @@ skinflatplus.decorBorderMessageByTheme = 1
 skinflatplus.decorBorderMessageSizeUser = 0
 skinflatplus.decorBorderMessageTypeUser = 0
 skinflatplus.decorBorderReplayByTheme = 1
-skinflatplus.decorBorderReplaySizeUser = 0
+skinflatplus.decorBorderReplaySizeUser = 10
 skinflatplus.decorBorderReplayTypeUser = 1
 skinflatplus.decorBorderTopBarByTheme = 1
 skinflatplus.decorBorderTopBarSizeUser = 5
-skinflatplus.decorBorderTopBarTypeUser = 1
+skinflatplus.decorBorderTopBarTypeUser = 2
 skinflatplus.decorBorderTrackByTheme = 1
 skinflatplus.decorBorderTrackSizeUser = 0
 skinflatplus.decorBorderTrackTypeUser = 0
@@ -109,61 +114,126 @@ skinflatplus.decorProgressSignalTypeUser = 0
 skinflatplus.decorProgressVolumeByTheme = 1
 skinflatplus.decorProgressVolumeSizeUser = 20
 skinflatplus.decorProgressVolumeTypeUser = 0
+skinflatplus.decorScrollBarByTheme = 1
+skinflatplus.decorScrollBarSizeUser = 15
+skinflatplus.decorScrollBarTypeUser = 0
+skinflatplus.DiskUsageFree = 1
+skinflatplus.DiskUsageShort = 0
 skinflatplus.DiskUsageShow = 2
 skinflatplus.EpgAdditionalInfoShow = 1
-skinflatplus.EpgRerunsShow = 1
-skinflatplus.MainMenuItemScale = 1.000000
+skinflatplus.EpgRerunsShow = 0
+skinflatplus.MainMenuItemScale = 0.550000
+skinflatplus.MainMenuWidgetActiveTimerHideEmpty = 1
+skinflatplus.MainMenuWidgetActiveTimerMaxCount = 4
+skinflatplus.MainMenuWidgetActiveTimerPosition = 3
+skinflatplus.MainMenuWidgetActiveTimerShow = 1
+skinflatplus.MainMenuWidgetActiveTimerShowActive = 0
+skinflatplus.MainMenuWidgetActiveTimerShowRecording = 1
+skinflatplus.MainMenuWidgetActiveTimerShowRemoteActive = 0
+skinflatplus.MainMenuWidgetActiveTimerShowRemoteRecording = 0
+skinflatplus.MainMenuWidgetActiveTimerShowRemoteRefreshTime = 1800
+skinflatplus.MainMenuWidgetCommandPosition = 9
+skinflatplus.MainMenuWidgetCommandShow = 0
+skinflatplus.MainMenuWidgetDVBDevicesDiscardNotUsed = 1
+skinflatplus.MainMenuWidgetDVBDevicesDiscardUnknown = 0
+skinflatplus.MainMenuWidgetDVBDevicesNativeNumbering = 0
+skinflatplus.MainMenuWidgetDVBDevicesPosition = 2
+skinflatplus.MainMenuWidgetDVBDevicesShow = 1
+skinflatplus.MainMenuWidgetLastRecMaxCount = 3
+skinflatplus.MainMenuWidgetLastRecPosition = 4
+skinflatplus.MainMenuWidgetLastRecShow = 1
+skinflatplus.MainMenuWidgetsEnable = 1
+skinflatplus.MainMenuWidgetSystemInfoPosition = 6
+skinflatplus.MainMenuWidgetSystemInfoShow = 1
+skinflatplus.MainMenuWidgetSystemUpdatesHideIfZero = 0
+skinflatplus.MainMenuWidgetSystemUpdatesPosition = 7
+skinflatplus.MainMenuWidgetSystemUpdatesShow = 0
+skinflatplus.MainMenuWidgetTemperaturesPosition = 8
+skinflatplus.MainMenuWidgetTemperaturesShow = 1
+skinflatplus.MainMenuWidgetTimerConflictsHideEmpty = 0
+skinflatplus.MainMenuWidgetTimerConflictsPosition = 5
+skinflatplus.MainMenuWidgetTimerConflictsShow = 0
+skinflatplus.MainMenuWidgetWeatherDays = 2
+skinflatplus.MainMenuWidgetWeatherPosition = 1
+skinflatplus.MainMenuWidgetWeatherShow = 1
+skinflatplus.MainMenuWidgetWeatherType = 1
 skinflatplus.marginOsdHor = 0
 skinflatplus.marginOsdVer = 0
+skinflatplus.MenuChannelShowCount = 1
 skinflatplus.MenuChannelView = 1
 skinflatplus.MenuContentFullSize = 0
 skinflatplus.MenuEventView = 1
+skinflatplus.MenuEventViewAllwaysWithDate = 1
+skinflatplus.MenuFullOsd = 0
 skinflatplus.MenuItemIconsShow = 1
 skinflatplus.MenuItemPadding = 0
 skinflatplus.MenuItemParseTilde = 1
 skinflatplus.MenuItemRecordingClearPercent = 1
+skinflatplus.MenuItemRecordingDefaultOldDays = 15
+skinflatplus.MenuItemRecordingSeenTreshold = 0.009800
 skinflatplus.MenuItemRecordingShowFolderDate = 1
+skinflatplus.MenuItemRecordingShowRecordingErrors = 1
+skinflatplus.MenuItemRecordingShowRecordingErrorsTreshold = 1000
+skinflatplus.MenuRecordingShowCount = 1
 skinflatplus.MenuRecordingView = 1
+skinflatplus.MenuTimerShowCount = 1
 skinflatplus.MenuTimerView = 3
+skinflatplus.MessageColorPosition = 1
 skinflatplus.MessageOffset = 0
+skinflatplus.PlaybackWeatherShow = 1
 skinflatplus.RecordingAdditionalInfoShow = 1
+skinflatplus.RecordingDimmOnPause = 1
+skinflatplus.RecordingDimmOnPauseDelay = 20
+skinflatplus.RecordingDimmOnPauseOpaque = 200
 skinflatplus.RecordingFormatShow = 1
 skinflatplus.RecordingResolutionAspectShow = 1
 skinflatplus.RecordingSimpleAspectFormat = 1
+skinflatplus.ScrollerDelay = 25
+skinflatplus.ScrollerEnable = 1
+skinflatplus.ScrollerStep = 4
+skinflatplus.ScrollerType = 0
+skinflatplus.ShortRecordingCount = 1
 skinflatplus.SignalQualityShow = 1
 skinflatplus.SignalQualityUseColors = 1
+skinflatplus.TimeSecsScale = 0.007000
+skinflatplus.TopBarFontClockScale = 0.013000
 skinflatplus.TopBarFontSize = 0.050000
+skinflatplus.TopBarHideClockText = 1
 skinflatplus.TopBarMenuIconShow = 1
 skinflatplus.TopBarRecConflictsHigh = 3
 skinflatplus.TopBarRecConflictsShow = 1
 skinflatplus.TopBarRecordingShow = 1
 skinflatplus.TVScraperChanInfoPosterSize = 0.010000
 skinflatplus.TVScraperChanInfoShowPoster = 1
-skinflatplus.TVScraperEPGInfoShowActors = 0
+skinflatplus.TVScraperEPGInfoShowActors = 1
 skinflatplus.TVScraperEPGInfoShowPoster = 1
-skinflatplus.TVScraperRecInfoShowActors = 0
+skinflatplus.TVScraperRecInfoShowActors = 1
 skinflatplus.TVScraperRecInfoShowPoster = 1
+skinflatplus.TVScraperReplayInfoPosterSize = 0.008500
+skinflatplus.TVScraperReplayInfoShowPoster = 1
+skinflatplus.WeatherFontSize = 0.055000
+
 
 h3. Empfohlene Einstellungen im VDR (Menue - Einstellungen - OSD)
 
-FontFix = Nimbus Mono L:Bold
-FontFixSize = 30
-FontFixSizeP = 0.028000
-FontOsd = VDRPT Sans:Regular
-FontOsdSize = 42
-FontOsdSizeP = 0.039000
-FontSml = PT Sans:Regular
-FontSmlSize = 33
-FontSmlSizeP = 0.031000
+FontFix = Noto Mono:Regular
+FontFixSize = 31
+FontFixSizeP = 0.029000
+FontOsd = Droid Sans:Regular
+FontOsdSize = 40
+FontOsdSizeP = 0.037000
+FontSml = Droid Sans:Regular
+FontSmlSize = 29
+FontSmlSizeP = 0.027000
 OSDAspect = 1.000000
 OSDHeight = 1080
 OSDHeightP = 1.000000
 OSDLanguage = de_DE
 OSDLeft = 0
 OSDLeftP = 0.000000
-OSDMessageTime = 5
+OSDMessageTime = 4
 OSDSkin = flatPlus
-OSDTheme = MVGreen
+OSDTheme = MVIndigo
 OSDTop = 0
 OSDTopP = 0.000000
 OSDWidth = 1920
