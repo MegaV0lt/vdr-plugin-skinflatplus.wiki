@@ -1,9 +1,5 @@
 h1. MegaV0lt MV-Theme
 
-Vereinfachte Vorschau von allen Farben der Themen
-
-!https://github.com/MegaV0lt/vdr-plugin-skinflatplus/assets/2804301/85c551f3-6cce-454e-9c85-c67052fb127b!
-
 h2. Einstellungen
 
 h3. OSD-Einstellungen
