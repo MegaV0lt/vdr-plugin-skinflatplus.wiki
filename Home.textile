@@ -76,9 +76,11 @@ Weiter kann die Anzeige der Kanalinfo, des Menü und weiteres individuell konfig
 
 h2. Installation
 
-Für Skin flatPlus wird ImageMagick benötigt.
+Für Skin flatPlus wird ImageMagick oder GraphicsMagick benötigt.
 <pre>
-aptitude install libmagick++5 libmagick++-dev
+aptitude install libmagick++6 libmagick++-dev
+oder
+aptitude install graphicsmagick libgraphicsmagick-dev
 </pre>
 
 Installation wie bei allen VDR Plugins
