@@ -8,12 +8,12 @@ h2. Einstellungen
 
 h3. OSD-Einstellungen
 
-* Standard-Schriftart: VDRPT Sans:Regular
-* Kleine Schriftart: PT Sans:Regular
-* Festbreiten-Schriftart: Nimbus Mono L:Bold
-* Standard-Schriftgröße: 3,9
-* Kleine Schriftgröße: 3,1
-* Festbreiten-Schriftgröße: 2,8
+* Standard-Schriftart: Droid Sans:Regular
+* Kleine Schriftart: Droid Sans:Regular
+* Festbreiten-Schriftart: Noto Mono:regular
+* Standard-Schriftgröße: 4,0
+* Kleine Schriftgröße: 2,9
+* Festbreiten-Schriftgröße: 3,1
 
 h3. Plugin-Einstellungen
 
